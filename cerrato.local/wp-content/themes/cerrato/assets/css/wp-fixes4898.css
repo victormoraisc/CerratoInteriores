@@ -1,0 +1,39 @@
+/* Ajustes de convivência entre o layout Cerrato e o WordPress */
+
+/* Remove o espaçamento que o WP injeta entre blocos raiz */
+.wp-site-blocks > * { margin-block-start: 0; margin-block-end: 0; }
+.wp-site-blocks { padding: 0; }
+.wp-site-blocks > main { display: block; }
+
+/* Header fixo não pode ficar embaixo da barra de admin */
+.admin-bar .site-header { top: calc(32px + 8px); }
+.admin-bar .site-header.scrolled { top: 32px; }
+@media (max-width: 782px) {
+	.admin-bar .site-header { top: calc(46px + 8px); }
+	.admin-bar .site-header.scrolled { top: 46px; }
+}
+
+/* Classes auxiliares usadas na página em blocos (substituem os style="" do HTML original) */
+.cr-mt1 { margin-top: 1rem; }
+.cr-pt-sm { padding-top: 0.5rem; }
+.cr-white { color: #FFFFFF; }
+.cr-mw-13 { max-width: 13ch; }
+.cr-mw-14 { max-width: 14ch; }
+.cr-mw-16 { max-width: 16ch; }
+.cr-mw-18 { max-width: 18ch; }
+.cr-lead { margin-top: 0.75rem; color: var(--muted); font-size: 0.92rem; max-width: 30ch; }
+.cr-lead-light { margin-top: 0.85rem; color: rgba(255, 255, 255, 0.82); max-width: 38ch; }
+
+/* O eyebrow agora é <p>: evita herdar a regra ".projects-head p" */
+.projects-head p.eyebrow { margin-top: 0; color: var(--turquoise); font-size: 0.65rem; }
+.projects-head p.eyebrow.eyebrow-dark { color: var(--gold); }
+@media (min-width: 768px) { .projects-head p.eyebrow { font-size: 0.68rem; } }
+
+/* O WP limita filhos de um bloco "constrained" ao contentSize (1340px) e centraliza.
+   Isso deixava ~2,5px de cada lado do hero em telas de ~1345px e cortava as seções em telas largas. */
+.wp-block-post-content > *,
+.wp-block-post-content.is-layout-constrained > * {
+	max-width: none !important;
+	margin-left: 0 !important;
+	margin-right: 0 !important;
+}

@@ -1,0 +1,57 @@
+HTTrack3.52-0 launched on Tue, 22 Dec 2026 15:41:06 at https://cerrato.local/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "pt_BR, en, *" https://cerrato.local/#httrack-bundle=cerrato.local -O1 "C:\Meus Sites\cerrato-interiores" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:41:30	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/quem-somos/ (from https://cerrato.local/)
+15:41:38	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/uploads/2026/12/IMG_4980-225x300.webp (from https://cerrato.local/)
+15:41:38	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/uploads/2026/12/IMG_4980-1152x1536.webp (from https://cerrato.local/)
+15:41:38	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/uploads/2026/12/Portfolio-Cerrato-3-320x427.webp (from https://cerrato.local/)
+15:41:38	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/uploads/2026/12/Portfolio-Cerrato-3-225x300.webp (from https://cerrato.local/)
+15:41:38	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/uploads/2026/12/Portfolio-Cerrato-3-768x1024.webp (from https://cerrato.local/)
+15:41:38	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/themes/cerrato/assets/fonts/Montserrat-Variable.woff2 (from https://cerrato.local/)
+15:41:38	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/uploads/2026/12/IMG_4953-1-768x1024.png (from https://cerrato.local/feed/)
+15:41:39	Warning: 	Moved Permanently for https://cerrato.local/category/banheiros-lavabos/
+15:41:39	Warning: 	File has moved from https://cerrato.local/category/banheiros-lavabos/ to https://cerrato.local/projetos/?categoria=banheiros-lavabos
+15:41:39	Warning: 	Moved Permanently for https://cerrato.local/category/suites-closets/
+15:41:39	Warning: 	File has moved from https://cerrato.local/category/suites-closets/ to https://cerrato.local/projetos/?categoria=suites-closets
+15:41:39	Warning: 	Moved Permanently for https://cerrato.local/category/salas-integradas-living/
+15:41:39	Warning: 	File has moved from https://cerrato.local/category/salas-integradas-living/ to https://cerrato.local/projetos/?categoria=salas-integradas-living
+15:41:39	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/category/cozinhas-planejadas/ (from https://cerrato.local/feed/)
+15:41:39	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-content/uploads/2026/12/Portfolio-Cerrato-5-819x1024.png (from https://cerrato.local/feed/)
+15:41:39	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/comments/feed/"https://gravatar.com/">Gravatar</a>.]] (from https://cerrato.local/comments/feed/)
+15:41:42	Warning: 	Moved Permanently for https://cerrato.local/?p=67
+15:41:42	Warning: 	File has moved from https://cerrato.local/?p=67 to https://cerrato.local/conceitos/
+15:41:42	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/projetos/ (from https://cerrato.local/conceitos/)
+15:41:42	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/projetos/?categoria=banheiros-lavabos (from https://cerrato.local/conceitos/)
+15:41:42	Error: 	"Not Found" (404) at link https://cerrato.local/projetos/?categoria=cozinhas-planejadas (from https://cerrato.local/conceitos/)
+15:41:42	Error: 	"Not Found" (404) at link https://cerrato.local/projetos/?categoria=salas-integradas-living (from https://cerrato.local/conceitos/)
+15:41:42	Error: 	"Not Found" (404) at link https://cerrato.local/projetos/?categoria=suites-closets (from https://cerrato.local/conceitos/)
+15:41:46	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcerrato.local%2Ffale-conosco%2F (from https://cerrato.local/fale-conosco/)
+15:41:46	Warning: 	Moved Permanently for https://cerrato.local/?p=245
+15:41:46	Warning: 	File has moved from https://cerrato.local/?p=245 to https://cerrato.local/fale-conosco/
+15:41:46	Warning: 	Moved Permanently for https://cerrato.local/category/cozinhas-planejadas/
+15:41:46	Warning: 	File has moved from https://cerrato.local/category/cozinhas-planejadas/ to https://cerrato.local/projetos/?categoria=cozinhas-planejadas
+15:41:46	Warning: 	Moved Permanently for https://cerrato.local/comments/feed/"https://gravatar.com/">Gravatar</a>.]]
+15:41:46	Warning: 	File has moved from https://cerrato.local/comments/feed/"https://gravatar.com/">Gravatar</a>.]] to https://cerrato.local/comments/feed/%22https:/gravatar.com/%22Gravatar/a.]]
+15:41:47	Warning: 	Moved Permanently for https://cerrato.local/?p=53
+15:41:47	Warning: 	File has moved from https://cerrato.local/?p=53 to https://cerrato.local/quem-somos/
+15:41:47	Info: 	Retry after error -4 (No data (connection closed)) at link https://cerrato.local/projetos/ (from https://cerrato.local/conceitos/)
+15:41:47	Error: 	"Not Found" (404) at link https://cerrato.local/projetos/?categoria=banheiros-lavabos (from https://cerrato.local/conceitos/)
+15:41:47	Warning: 	Moved Permanently for https://cerrato.local/?p=98
+15:41:47	Warning: 	File has moved from https://cerrato.local/?p=98 to https://cerrato.local/banheiros-lavabos/
+15:41:47	Warning: 	Moved Permanently for https://cerrato.local/?p=94
+15:41:47	Warning: 	File has moved from https://cerrato.local/?p=94 to https://cerrato.local/suites-closets/
+15:41:47	Warning: 	Moved Permanently for https://cerrato.local/?p=92
+15:41:47	Warning: 	File has moved from https://cerrato.local/?p=92 to https://cerrato.local/salas-integradas-living/
+15:41:47	Warning: 	Moved Permanently for https://cerrato.local/?p=1
+15:41:47	Warning: 	File has moved from https://cerrato.local/?p=1 to https://cerrato.local/cozinhas-planejadas/
+15:41:47	Error: 	"Not Found" (404) at link https://cerrato.local/comments/feed/%22https:/gravatar.com/%22Gravatar/a.]] (from https://cerrato.local/comments/feed/"https://gravatar.com/">Gravatar</a>.]])
+15:41:47	Error: 	"Not Found" (404) at link https://cerrato.local/projetos/ (from https://cerrato.local/conceitos/)
+15:41:47	Error: 	"Not Found" (404) at link https://cerrato.local/cozinhas-planejadas/feed/%22https:/gravatar.com/%22Gravatar/a.]] (from https://cerrato.local/cozinhas-planejadas/feed/)
+
+HTTrack Website Copier/3.52-0 mirror complete in 41 seconds : 207 links scanned, 172 files written (20332169 bytes overall) [19423933 bytes received at 473754 bytes/sec], 1828752 bytes transferred using HTTP compression in 52 files, ratio 20%, 8.3 requests per connection
+(7 errors, 24 warnings, 15 messages)
